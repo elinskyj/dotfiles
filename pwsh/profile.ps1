@@ -16,6 +16,9 @@ $custom = Split-Path $profile | Join-Path -ChildPath 'custom'
 #f45873b3-b655-43a6-b217-97c00aa0db58 PowerToys CommandNotFound module
 Import-Module -Name Microsoft.WinGet.CommandNotFound
 
+# https://www.powershellgallery.com/packages/cd-extras/3.0.0
+Import-Module -Name cd-extras
+
 if (Test-Path -Path $custom) {
   foreach ($file in Get-ChildItem -Path $custom -Filter *.ps1) { . $file }
 }
