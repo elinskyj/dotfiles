@@ -1,0 +1,25 @@
+/*
+ * set toolkit.legacyUserProfileCustomizations.stylesheets to true in about:config
+ * https://github.com/zen-browser/desktop/issues/9316#issuecomment-3044240611
+ */
+
+/* little zen */
+:root[zen-little-window] {
+  /* add space around urlbar */
+  & #nav-bar-customization-target {
+    & > toolbarspring:first-of-type,
+    > toolbarspring:last-of-type {
+      display: flex !important;
+    }
+  }
+  /* transparent background */
+  & #zen-browser-background {
+    --zen-main-browser-background: transparent !important;
+  }
+  & #zen-little-window-open-in-space {
+    background: transparent !important;
+  }
+  & #zen-little-window-open-shortcut {
+    background: rgba(0, 0, 0, 0.4) !important;
+  }
+}
