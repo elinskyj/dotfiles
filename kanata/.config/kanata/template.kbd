@@ -1,10 +1,10 @@
 ;; general
 (deftemplate homerowl (tap-action hold-action hold-time)
-  (tap-hold-release-keys $tt $hold-time $tap-action $hold-action $left-hand-keys)
+  (tap-hold-release-keys $tt $hold-time $tap-action $hold-action $lhk)
 )
 
 (deftemplate homerowr (tap-action hold-action hold-time)
-  (tap-hold-release-keys $tt $hold-time $tap-action $hold-action $right-hand-keys)
+  (tap-hold-release-keys $tt $hold-time $tap-action $hold-action $rhk)
 )
 
 (deftemplate tap-layer (tap-action layer)

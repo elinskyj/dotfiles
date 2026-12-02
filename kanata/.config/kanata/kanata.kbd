@@ -28,6 +28,8 @@
     h j k l ; '
     n m , . /
   )
+  lhk $left-hand-keys
+  rhk $right-hand-keys
 )
 
 (defvirtualkeys
