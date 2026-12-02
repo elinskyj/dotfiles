@@ -13,7 +13,7 @@ oh-my-posh init pwsh --config "https://raw.githubusercontent.com/JanDeDobbeleer/
 
 $custom = Split-Path $profile | Join-Path -ChildPath 'custom'
 
-#f45873b3-b655-43a6-b217-97c00aa0db58 PowerToys CommandNotFound module
+# f45873b3-b655-43a6-b217-97c00aa0db58 PowerToys CommandNotFound module
 Import-Module -Name Microsoft.WinGet.CommandNotFound
 
 # https://www.powershellgallery.com/packages/cd-extras/3.0.0
