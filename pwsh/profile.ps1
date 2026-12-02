@@ -22,3 +22,6 @@ Import-Module -Name cd-extras
 if (Test-Path -Path $custom) {
   foreach ($file in Get-ChildItem -Path $custom -Filter *.ps1) { . $file }
 }
+
+# https://docs.atuin.sh/latest/guide/installation/#on-windows
+atuin init powershell --disable-up-arrow | Out-String | Invoke-Expression
