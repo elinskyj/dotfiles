@@ -8,7 +8,8 @@
     The Oh My Posh prompt is initialized with a specific theme configuration. You can change the theme by modifying the path in the init command.
 #>
 
-oh-my-posh init pwsh --config "$env:LOCALAPPDATA\Programs\oh-my-posh\themes\powerlevel10k_rainbow.omp.json" | Invoke-Expression
+# https://ohmyposh.dev/docs/themes/
+oh-my-posh init pwsh --config "https://raw.githubusercontent.com/JanDeDobbeleer/oh-my-posh/refs/heads/main/themes/powerlevel10k_rainbow.omp.json" | Invoke-Expression
 
 $custom = Split-Path $profile | Join-Path -ChildPath 'custom'
 
