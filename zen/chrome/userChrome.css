@@ -3,6 +3,11 @@
  * https://github.com/zen-browser/desktop/issues/9316#issuecomment-3044240611
  */
 
+/* main window */
+#urlbar .urlbar-input {
+  text-align: center !important;
+}
+
 /* little zen */
 :root[zen-little-window] {
   /* add space around urlbar */
