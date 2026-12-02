@@ -54,7 +54,7 @@
   l (t! homerowr l ralt $ht)
   ; (t! homerowr (t! action-sft (tap-dance 100 (; sldr)) ;) rmet $hts)
   v (t! tap-layer v vim-n)
-  m (t! tap-layer m med)
+  m (tap-dance $tt (m (multi (layer-switch med) (on-idle 500 tap-vkey to-base))))
 
   lsft (tap-dance $tt (lsft @cwt))
   rsft (tap-dance $tt (rsft @cwt))
