@@ -48,7 +48,7 @@ docker_fzf() {
           login)
             local args="{{<registry_url>}}" ;;
           run)
-            local args="$(docker_images_fzf "$2")" 
+            local args="$(docker_images_fzf "$2")"
             [[ -z $args ]] && return 1 ;;
           tag)
             local args="{{<source_image>}} {{<target_image>}}" ;;
@@ -58,7 +58,7 @@ docker_fzf() {
 }
 
 docker_builder_commands() {
-  
+
 }
 
 docker_compose_commands() {
@@ -288,6 +288,9 @@ docker_compose_up() {
     docker compose -f $f up $opt
   done
 }
+
+dcup() ( docker_compose_up $@ )
+dcupd() { docker_compose_up -d $@ )
 
 docker_images_fzf() {
   local images=$(docker images --format "table {{.Repository}}\t{{.Tag}}")

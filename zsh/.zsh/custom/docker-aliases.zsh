@@ -17,8 +17,6 @@ alias dstat='docker stats $(docker_ps_fzf)'
 
 alias dco='docker_compose_commands'
 alias dce='docker_compose_commands "" edit'
-alias dcup='docker_compose_up'
-alias dcupd='docker_compose_up -d'
 alias dcupf='docker compose -f $(docker_compose_fzf) up -d --force-recreate'
 alias dcdn='docker compose -f $(docker_compose_fzf) down'
 alias dcl='docker_compose_commands logs'
