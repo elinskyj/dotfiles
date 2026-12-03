@@ -8,6 +8,19 @@
   text-align: center !important;
 }
 
+/* glance */
+.zen-glance-overlay {
+  & box.browserContainer {
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(0.75rem);
+    box-shadow: 0 0 64px black;
+  }
+}
+
+.zen-glance-sidebar-container {
+  border: none;
+}
+
 /* little zen */
 :root[zen-little-window] {
   /* add space around urlbar */
